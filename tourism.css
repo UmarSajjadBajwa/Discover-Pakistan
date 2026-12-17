@@ -1,0 +1,8 @@
+.destination-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.destination-card { background: white; border: 1px solid #d5e6d9; border-radius: 10px; overflow: hidden; padding-bottom: 12px; }
+.destination-card img { width: 100%; height: 160px; object-fit: cover; }
+.destination-card h2, .destination-card p { margin-left: 13px; margin-right: 13px; }
+.destination-card h2 { font-size: 20px; }
+.surprise-box { text-align: center; margin-top: 25px; padding: 20px; background: #e5f3e9; border-radius: 10px; }
+@media (max-width: 750px) { .destination-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .destination-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,16 @@
+.contact-container { 
+    max-width: 700px;
+ }
+
+form { 
+    background: white; 
+    padding: 25px; 
+    border-radius: 10px; 
+    border: 1px solid #d5e6d9; 
+}
+label { 
+    display: block; margin: 12px 0 5px; font-weight: bold; }
+input, textarea { width: 100%; padding: 11px; border: 1px solid #b9cbbf; border-radius: 5px; font: inherit; }
+textarea { resize: vertical; }
+form button { margin-top: 15px; }
+#formMessage { color: #075e3c; font-weight: bold; }
